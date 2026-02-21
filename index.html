@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Productos en venta</title>
+</head>
+<body>
+    <!---------------VENTANA JS---------->
+
+    <div class="ventana_container">
+        <div class="ventana_box">
+            <ul class="ventana_ul">
+                <li class="list_ventana"><a class="a_ventana" href="#venir_inicio">Inicio</a></li>
+                <li class="list_ventana"><a class="a_ventana" href="#venir_producto">Producto</a></li>
+                <li class="list_ventana"><a class="a_ventana" href="#venir_servicio">Servicio</a></li>
+                <li class="list_ventana"><a class="a_ventana" href="#venir_nosotros">Nosotros</a></li>
+                <li class="list_ventana"><a class="a_ventana" href="#venir_contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+
+
+    <!---------------VENTANA JS END---------->
+
+    <!---------------HEADER---------->
+
+    <header class="header" >
+        <h2>TECHNO</h2>
+        <span class="material-symbols-outlined abrir--ventana">Menu</span>
+    </header>
+
+    <!---------------HEADER END---------->
+
+    <!---------------MAIN END---------->
+
+    <main class="slider_container" id="venir_inicio">
+        <div class="slider">
+            <div class="slider_box">
+                <div class="slide">
+                    <img src="auricular--small.png" srcset="auricular--small.png 400w, auricular--medium.png 800w,auricular.png 1400w" sizes="(max-width: 400px) 100vw, (max-width: 600px) 100vw, 100vw"  alt="auricular" >
+                </div>
+                <div class="slider_content">
+                    <h1 class="text-color">Auricular</h1>
+                    <p>Auriculares de ultima generación</p>
+                    <button class="button_slider button--slider"  type="button">
+                        <span class="text-button">Ver más</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="information_content">
+                    <h1 class="text-color">Auricular</h1>
+                    <p class="texto">Sonido envolvente de alta fidelidad con graves profundos y agudos claros, diseño ergonómico y cómodo para largas sesiones de uso. Panel táctil intuitivo, batería de larga duración y conexión estable para que disfrutes música, llamadas y contenido sin interrupciones — ideal para tu día a día.</p>
+                    <div class="volver">
+                        <span>Precio :  60$</span>
+                        <button type="button" class="button_volver  button--slider"> <span class="material-symbols-outlined">arrow_back</span>Volver</button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="slider_box">
+                <div class="slide">
+                    <img src="airpods--small.png" srcset="airpods--small.png 400w, airpods--medium.png 800w, airpods.png 1400w" sizes="(max-width: 400px) 100vw, (max-width: 600px) 100vw, 100vw"  alt="airpods" > 
+                </div>
+                <div class="slider_content">
+                    <h1 class="text-color">Airpods</h1>
+                    <p>Airdpods de ultima generación</p>
+                    <button class="button_slider button--slider"  type="button">
+                        <span class="text-button">Ver más</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="information_content">
+                    <h1 class="text-color">Airpods</h1>
+                    <p class="texto">Experiencia inalámbrica premium con cancelación de ruido activa inteligente, ajuste cómodo y estable, y sonido equilibrado que realza cada detalle. Integración fluida con tus dispositivos, controles táctiles precisos y batería rápida para que nunca te detengas.</p>
+                    <div class="volver">
+                        <span>Precio : 120$</span>
+                        <button type="button" class="button_volver  button--slider"> <span class="material-symbols-outlined">arrow_back</span>Volver</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="slider_box"> 
+                <div class="slide">
+                    <img src="smartwatch--small.png" srcset="smartwatch--small.png 400w, smartwatch--medium.png 800w, smartwatch.png 1400w" sizes="(max-width: 400px) 100vw, (max-width: 600px) 100vw, 100vw"  alt="smartwatch" >
+                </div>
+                <div class="slider_content">
+                    <h1 class="text-color">SmartWatch</h1>
+                    <p>SmartWatch de ultima generación</p>
+                    <button class="button_slider button--slider"  type="button">
+                        <span class="text-button">Ver más</span>
+                        <span class="material-symbols-outlined">arrow_forward</span>
+                    </button>
+                </div>
+                <div class="information_content">
+                    <h1 class="text-color">SmartWatch</h1>
+                    <p class="texto">Reloj inteligente con pantalla nítida y vibrant, monitoreo de salud (pulso, sueño, actividad), notificaciones en tiempo real y modos deportivos versátiles. Diseño moderno y ligero, batería duradera y conectividad eficiente para acompañarte desde el gym hasta la rutina diaria.</p>
+                    <div class="volver">
+                        <span>Precio : 300$</span>
+                        <button type="button" class="button_volver  button--slider"> <span class="material-symbols-outlined">arrow_back</span>Volver</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="next_back">
+            <div class="next" onclick="prevSlider()">&#10094;</div>
+            <div  class="back" onclick="nextSlider()">&#10095;</div>
+        </button>
+        <div class="dots-container"></div>
+    </main>
+
+    <!---------------MAIN END---------->
+
+    <!-----------MODAL ASIDE VENDER------------->
+
+    <div class="modal">
+        <div class="modal_container">
+            <form class="modal_form enviar--formulario" action="https://formspree.io/f/mbdygpnz"
+            method="POST">
+
+                <div class="x modal_cerrar">X</div>
+                <div class="modal_producto">
+                    <img class="modal_img" src="" alt="">
+                <div class="modal_datos">
+                    <span class="modal_nombre"></span>
+                    <span class="modal_precio"></span>
+                </div>
+                </div>
+
+                <input type="hidden" name="producto" id="modal_producto">
+                <input type="hidden" name="precio" id="modal_precio">
+
+                <div class="modal_formulario">
+                    <div class="container_label"> 
+                        <input type="text" name="nombre" required placeholder="">
+                        <label>Nombre</label>
+                    </div>
+                    <div class="container_label"> 
+                        <input type="email" name="email" required placeholder="">
+                        <label>Email</label>
+                    </div>
+                </div>
+
+            
+
+                <div class="container_button">
+                    <button class="button_cerrar modal_cerrar">Cancelar</button>
+                    <button type="submit" class="button_modal">Continuar compra</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-----------MODAL ASIDE VENDER END------------->
+
+
+    <!---------------ASIDE---------->
+
+    <aside class="aside" id="venir_producto">
+        <h1 class="text-color">Nuestros Productos</h1>
+        <p>Descubre la innovación que marca la diferencia</p>
+        <div class="aside_container">
+            <div class="box_aside">
+                <div class="img_aside">
+                    <img class="img_producto" src="auricular--medium.png" alt="auricular" loading="lazy">
+                </div>
+                <div class="aside_informacion">
+                    <h2>Headphones Elite</h2>
+                    <p>Audio de calidad profesional</p>
+                    <div class="aside_items">
+                        <span>60$</span>
+                        <button class="button_buy" data-index="0">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="box_aside">
+                <div class="img_aside">
+                    <img class="img_producto" src="airpods--medium.png" alt="airpods" loading="lazy">
+                </div>
+                <div class="aside_informacion">
+                    <h2>Airpods</h2>
+                    <p class="text-bot">Cancelacion de ruido absoluto</p>
+                    <div class="aside_items">
+                        <span>120$</span>
+                        <button class="button_buy" data-index="1">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="box_aside">
+                <div class="img_aside">
+                    <img class="img_producto" src="smartwatch--medium.png" alt="smartwatch" loading="lazy">
+                </div>
+                <div class="aside_informacion">
+                    <h2>SmartWatch Ultra</h2>
+                    <p>Tu asistente personal 24/7
+                    <div class="aside_items">
+                        <span>300$</span>
+                        <button class="button_buy" data-index="2">
+                            Comprar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <!---------------ASIDE END---------->
+
+    <!---------------ASIDE SECUNDARIO---------->
+    <aside class="aside_secundario" id="venir_servicio">
+        <h1 class="text-color">¿Por qué elegirnos?</h1>
+        <p>Ofrecemos las mejores soluciones tecnológicas del mercado</p>
+        <div class="article_container ">
+            <article class="articles box--visible">
+                <span class="material-symbols-outlined">
+                    bolt
+                </span>
+                <span class="sub_titulo">Velocidad Extrema</span>
+                <p>Procesadores de última generación para rendimiento sin precedentes</p>
+            </article>
+            <article class="articles box--visible">
+                <span class="material-symbols-outlined">
+                    shield
+                </span>
+                <span class="sub_titulo">Seguridad Total</span>
+                <p>Protección avanzada para tus datos más importantes</p>
+            </article>
+            <article class="articles box--visible">
+                <span class="material-symbols-outlined">
+                    rocket_launch
+                </span>
+                <span class="sub_titulo">Innovación Constante</span>
+                <p>Siempre a la vanguardia de la tecnología</p>
+            </article>
+            <article class="articles box--visible">
+                <span class="material-symbols-outlined">
+                    public
+                </span>
+                <span class="sub_titulo">Conectividad Global</span>
+                <p>Mantente conectado en cualquier lugar del mundo</p>
+            </article>
+        </div>
+    </aside>
+
+    <!---------------ASIDE SECUNDARIO END---------->
+
+    <!---------------FROMS ---------->
+    <section class="contact-layout" >
+        <form class="form enviar--formulario" id="venir_nosotros"
+        action="https://formspree.io/f/mbdygpnz"
+        method="POST">
+            <fieldset class="fieldset">
+                <legend class="legend "> Contácanos</legend>
+                <div class="container_label"> 
+                    <input type="text" name="nombre" required placeholder="">
+                    <label>Nombre</label>
+                </div>
+                <div class="container_label"> 
+                    <input type="email" name="email" required placeholder="">
+                    <label>Email</label>
+                </div>
+                <div class="container_label label--textarea"> 
+                    <textarea class="textarea" placeholder="" rows="6" name="mensaje"></textarea>
+                    <label>Mensaje</label>
+                </div>
+                <button type="submit" class="button_form">
+                    <span>Enviar mensaje</span>
+                    <span class="material-symbols-outlined">send</span>
+                </button>
+            </fieldset>
+        </form>
+
+    <!---------------FROMS END---------->
+
+    <!---------------NAV--------->
+
+        <nav class="navbar" id="venir_contacto">
+            <span class="text-color">Información</span>
+            <div class="navbar_container">
+                <div class="navbar_box">
+                    <span class="material-symbols-outlined">mail</span>
+                    <div class="navbar_text">
+                        <span>info@techno.com</span>
+                        <span class="text-bot">Escríbenos 24/7</span>
+                    </div>
+                </div>
+                <div class="navbar_box">
+                    <span class="material-symbols-outlined">phone</span>
+                    <div class="navbar_text">
+                        <span>+1 (555) 123-4567</span>
+                        <span class="text-bot">Lun-Vie 9am-6pm</span>
+                    </div>
+                </div>
+                <div class="navbar_box">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <div class="navbar_text">
+                        <span>Silicon Valley, CA</span>
+                        <span class="text-bot">Estados Unidos</span>
+                    </div>
+                </div>
+            </div>
+            <div class="links">
+                <span class="text-color">Síguenos</span>
+                <ul class="ul_links">
+                    <li class="li_links"><a href="https://wa.me/59160689819" target="_blank" rel="noopener noreferrer" class="a_links"> <span class="fa-brands fa-whatsapp"></span> </a></li>
+                    <li class="li_links"><a href="https://www.facebook.com/profile.php?id=61588217743762&locale=es_LA" target="_blank" rel="noopener noreferrer" class="a_links"> <span class="fa-brands fa-facebook"></span> </a></li>
+                    <li class="li_links"><a href="https://www.instagram.com/deyv.idcalle/" target="_blank" rel="noopener noreferrer" class="a_links"> <span class="fa-brands fa-instagram"></span> </a></li>
+                </ul>
+            </div>
+        </nav>
+    </section>
+
+    <!---------------NAV END--------->
+
+    <!---------------FOOTER--------->
+
+    <footer class="footer">
+        <p class="text-bot">&copy;2026 TECHNO. Todos los derechos reservados.</p>
+    </footer>
+
+
+    <!---------------FOOTER END--------->
+
+
+        <script src="code.js"></script>
+
+</body>
+</html>
